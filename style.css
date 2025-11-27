@@ -1,0 +1,143 @@
+.root {
+    -fx-background-color: #f5f7f6;
+    -fx-font-family: "Segoe UI", "Poppins", sans-serif;
+    -fx-font-size: 14px;
+    -fx-text-fill: #333333;
+}
+
+.label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+
+.text-field, .combo-box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #dcdcdc;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 6 10;
+    -fx-prompt-text-fill: #888888;
+    -fx-text-fill: #333333;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.03), 4, 0.3, 0, 1);
+}
+
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: #34a853;
+    -fx-effect: dropshadow(gaussian, rgba(52,168,83,0.2), 6, 0.3, 0, 2);
+}
+
+.button {
+    -fx-background-color: linear-gradient(to bottom right, #4cd964, #34a853);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-padding: 9 18;
+    -fx-cursor: hand;
+    -fx-font-size: 13.5px;
+    -fx-border-color: transparent;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 5, 0.3, 0, 3);
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom right, #3ec75c, #2d8a43);
+    -fx-effect: dropshadow(gaussian, rgba(52,168,83,0.3), 8, 0.4, 0, 3);
+}
+
+.button:pressed {
+    -fx-background-color: linear-gradient(to bottom right, #2d8a43, #267a3a);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 2, 0.2, 0, 1);
+}
+
+.button.cancel {
+    -fx-background-color: linear-gradient(to bottom right, #ff5c5c, #e53935);
+}
+
+.button.cancel:hover {
+    -fx-background-color: linear-gradient(to bottom right, #ff3b3b, #c62828);
+}
+
+.harga {
+    -fx-font-size: 15px;
+    -fx-text-fill: #2d8a43;
+    -fx-font-weight: bold;
+}
+
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 10px;
+    -fx-border-color: #dddddd;
+    -fx-border-radius: 10px;
+    -fx-padding: 5;
+    -fx-table-cell-border-color: #eeeeee;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 6, 0.2, 0, 2);
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #34a853;
+    -fx-background-radius: 10 10 0 0;
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-size: 35px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER;
+    -fx-text-fill: white;
+}
+
+.table-row-cell {
+    -fx-background-color: #ffffff;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #f8fdf8;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #e4f8e7;
+}
+
+.dialog-pane {
+    -fx-background-color: white;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-font-family: "Segoe UI", "Poppins", sans-serif;
+}
+
+.dialog-pane:header *.header-panel {
+    -fx-background-color: #34a853;
+    -fx-background-radius: 10 10 0 0;
+}
+
+.dialog-pane:header *.header-panel *.label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.date-picker {
+    -fx-background-color: white;
+    -fx-border-color: #dcdcdc;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.date-picker:focused {
+    -fx-border-color: #34a853;
+    -fx-effect: dropshadow(gaussian, rgba(52,168,83,0.3), 5, 0.2, 0, 2);
+}
+
+.tooltip {
+    -fx-background-color: rgba(0,0,0,0.8);
+    -fx-text-fill: white;
+    -fx-padding: 6;
+    -fx-background-radius: 6;
+    -fx-font-size: 12px;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #b9e4c2;
+    -fx-background-radius: 5;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #34a853;
+}
